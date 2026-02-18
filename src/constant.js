@@ -1,5 +1,5 @@
 export const BASE_URL = process.env.NEXT_PUBLIC_API_URL;
-
+ 
 // ms-admin apis
 // login api
 export const ADMIN_LOGIN = `${BASE_URL}/api-op/login/`

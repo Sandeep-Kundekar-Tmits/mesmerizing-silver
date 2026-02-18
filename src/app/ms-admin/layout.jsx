@@ -19,6 +19,7 @@ import {
 import { FaRegUser, FaChevronDown, FaChevronRight, FaRegPaperPlane } from 'react-icons/fa';
 import { RiMenu3Line } from 'react-icons/ri';
 import { FiUser } from "react-icons/fi";
+import { FiLogOut } from "react-icons/fi";
 import { RiCouponLine } from "react-icons/ri";
 import { TbMapPinCode } from "react-icons/tb";
 import { useMemo } from "react";
@@ -55,72 +56,136 @@ export default function Layout({ children }) {
     });
 
     // Sidebar items with nested structure
-    const sidebarItems = useMemo(() => [
+    const sidebarItems = useMemo(
+      () => [
         // {
         //     name: 'Back-Office User',
         //     path: 'back-office-user',
         //     icon: <FiUser className="sidebar-icon" />
         // },
         {
-            name: 'Customer',
-            path: 'customer',
-            icon: <LuUsers className="sidebar-icon" />
+          name: "Customer",
+          path: "customer",
+          icon: <LuUsers className="sidebar-icon" />,
         },
         {
-            name: 'Menu Management',
-            icon: <BiSolidCategory className="sidebar-icon" />,
-            children: [
-                { name: 'Category', path: 'category', icon: <MdCategory className="sidebar-icon" /> },
-                { name: 'Collection', path: 'sub-category', icon: <MdCollectionsBookmark className="sidebar-icon" /> }
-            ]
+          name: "Menu Management",
+          icon: <BiSolidCategory className="sidebar-icon" />,
+          children: [
+            {
+              name: "Category",
+              path: "category",
+              icon: <MdCategory className="sidebar-icon" />,
+            },
+            {
+              name: "Collection",
+              path: "sub-category",
+              icon: <MdCollectionsBookmark className="sidebar-icon" />,
+            },
+          ],
         },
         {
-            name: 'Products',
-            path: 'products',
-            icon: <BsBoxSeam className="sidebar-icon" />
+          name: "Products",
+          path: "products",
+          icon: <BsBoxSeam className="sidebar-icon" />,
         },
         {
-            name: 'Home Page',
-            icon: <IoHomeOutline className="sidebar-icon" />,
-            children: [
-                { name: 'Slider Banner', path: 'slider-banner', icon: <MdOutlineImage className="sidebar-icon" /> },
-                { name: 'Offers Banners', path: 'offers-banner', icon: <MdOutlineLocalOffer className="sidebar-icon" /> },
-                { name: 'Category/SubCategory Banners', path: 'category-banner', icon: <AiOutlineAppstore className="sidebar-icon" /> },
-                { name: "Best Seller Products", path: "best-seller-product", icon: <FaStar className="sidebar-icon" /> },
-                { name: "Category Featured Products", path: "category-featured-product", icon: <FaThLarge className="sidebar-icon" /> }
-            ]
+          name: "Home Page",
+          icon: <IoHomeOutline className="sidebar-icon" />,
+          children: [
+            {
+              name: "Slider Banner",
+              path: "slider-banner",
+              icon: <MdOutlineImage className="sidebar-icon" />,
+            },
+            {
+              name: "Offers Banners",
+              path: "offers-banner",
+              icon: <MdOutlineLocalOffer className="sidebar-icon" />,
+            },
+            {
+              name: "Category/SubCategory Banners",
+              path: "category-banner",
+              icon: <AiOutlineAppstore className="sidebar-icon" />,
+            },
+            {
+              name: "Best Seller Products",
+              path: "best-seller-product",
+              icon: <FaStar className="sidebar-icon" />,
+            },
+            {
+              name: "Category Featured Products",
+              path: "category-featured-product",
+              icon: <FaThLarge className="sidebar-icon" />,
+            },
+          ],
         },
         {
-            name: 'Order',
-            path: 'order',
-            icon: <LuClipboardCheck className="sidebar-icon" />,
-            children: [
-                { name: 'Placed Orders', path: 'placed-orders', icon: <FaBoxOpen className="sidebar-icon" /> },
-                { name: 'Processing Orders', path: 'processing-orders', icon: <AiOutlineShoppingCart className="sidebar-icon" /> },
-                { name: 'Shipped Orders', path: 'shipped-orders', icon: <FaShippingFast className="sidebar-icon" /> },
-                { name: 'Delivered Orders', path: 'delivered-orders', icon: <AiOutlineCheckCircle className="sidebar-icon" /> },
-                { name: 'Pending Orders', path: 'pending-orders', icon: <AiOutlineClockCircle className="sidebar-icon" /> },
-                { name: 'Failed Orders', path: 'failed-orders', icon: <AiOutlineStop className="sidebar-icon" /> },
-                { name: 'Cancelled Orders', path: 'cancelled-orders', icon: <MdOutlineCancel className="sidebar-icon" /> },
-            ]
+          name: "Order",
+          path: "order",
+          icon: <LuClipboardCheck className="sidebar-icon" />,
+          children: [
+            {
+              name: "Placed Orders",
+              path: "placed-orders",
+              icon: <FaBoxOpen className="sidebar-icon" />,
+            },
+            {
+              name: "Processing Orders",
+              path: "processing-orders",
+              icon: <AiOutlineShoppingCart className="sidebar-icon" />,
+            },
+            {
+              name: "Shipped Orders",
+              path: "shipped-orders",
+              icon: <FaShippingFast className="sidebar-icon" />,
+            },
+            {
+              name: "Delivered Orders",
+              path: "delivered-orders",
+              icon: <AiOutlineCheckCircle className="sidebar-icon" />,
+            },
+            {
+              name: "Pending Orders",
+              path: "pending-orders",
+              icon: <AiOutlineClockCircle className="sidebar-icon" />,
+            },
+            {
+              name: "Failed Orders",
+              path: "failed-orders",
+              icon: <AiOutlineStop className="sidebar-icon" />,
+            },
+            {
+              name: "Cancelled Orders",
+              path: "cancelled-orders",
+              icon: <MdOutlineCancel className="sidebar-icon" />,
+            },
+          ],
         },
         {
-            name: 'Coupon',
-            path: 'coupon',
-            icon: <RiCouponLine className="sidebar-icon" />,
+          name: "Coupon",
+          path: "coupon",
+          icon: <RiCouponLine className="sidebar-icon" />,
         },
         {
-            name: 'Subscriptions',
-            path: 'subscriptions',
-            icon: <FaRegPaperPlane
-                className="sidebar-icon" />,
+          name: "Subscriptions",
+          path: "subscriptions",
+          icon: <FaRegPaperPlane className="sidebar-icon" />,
         },
+        {
+          name: "Logout",
+          icon: <FiLogOut className="sidebar-icon" />,
+          action: "logout",
+        },
+
         // {
         //     name: 'Pincode',
         //     path: 'pincode',
         //     icon: <TbMapPinCode className="sidebar-icon" />
         // }
-    ], []);
+      ],
+      [],
+    );
     // Check authentication
     useEffect(() => {
         const accessToken = localStorage.getItem('access_token');
@@ -140,73 +205,96 @@ export default function Layout({ children }) {
         }));
     }, []);
 
-    const isActive = useCallback((path) => {
+    const isActive = useCallback(
+      (path) => {
         if (!path) return false;
         return pathname === `/ms-admin/${path}`;
-    }, [pathname]);
+      },
+      [pathname],
+    );
+
+    const handleLogout = useCallback(() => {
+      // Remove only tokens
+      localStorage.removeItem("access_token");
+      localStorage.removeItem("refresh_token");
+
+      
+      // Redirect to login page
+      router.push("/ms-admin");
+    }, [router]);
+
     const renderNavItem = useCallback((item) => {
         const hasChildren = item.children && item.children.length > 0;
         const isExpanded = expandedMenus[item.name];
-
+        
         return (
-            <React.Fragment key={item.name}>
-                <NavItem>
-                    <NavLink
-                        onClick={() =>
-                            hasChildren ? toggleMenu(item.name) : router.push(`/ms-admin/${item.path}`)
-                        }
-                        className={`sidenav-item ${isActive(item.path) ||
-                            (hasChildren && item.children.some((child) => isActive(child.path)))
-                            ? "active"
-                            : ""
-                            }`}
-                        style={{ cursor: "pointer" }}
-                    >
-                        <div className="d-flex align-items-center">
-                            {item.icon}
-                            {sidebarOpen && (
-                                <span className="ms-2 d-flex align-items-center w-100 justify-content-between">
-                                    <span>{item.name}</span>
-                                    {hasChildren && (
-                                        <span>
-                                            {isExpanded ? (
-                                                <FaChevronDown size={12} />
-                                            ) : (
-                                                <FaChevronRight size={12} />
-                                            )}
-                                        </span>
-                                    )}
-                                </span>
-                            )}
-                        </div>
-                    </NavLink>
-                </NavItem>
+          <React.Fragment key={item.name}>
+            <NavItem>
+              <NavLink
+                onClick={() => {
+                  if (item.action === "logout") {
+                    handleLogout();
+                  } else if (hasChildren) {
+                    toggleMenu(item.name);
+                  } else {
+                    router.push(`/ms-admin/${item.path}`);
+                  }
+                }}
+                className={`sidenav-item ${
+                  isActive(item.path) ||
+                  (hasChildren &&
+                    item.children.some((child) => isActive(child.path)))
+                    ? "active"
+                    : ""
+                }`}
+                style={{ cursor: "pointer" }}
+              >
+                <div className="d-flex align-items-center">
+                  {item.icon}
+                  {sidebarOpen && (
+                    <span className="ms-2 d-flex align-items-center w-100 justify-content-between">
+                      <span>{item.name}</span>
+                      {hasChildren && (
+                        <span>
+                          {isExpanded ? (
+                            <FaChevronDown size={12} />
+                          ) : (
+                            <FaChevronRight size={12} />
+                          )}
+                        </span>
+                      )}
+                    </span>
+                  )}
+                </div>
+              </NavLink>
+            </NavItem>
 
-                {/* Render children when expanded */}
-                {hasChildren && isExpanded && sidebarOpen && (
-                    <div className="sidebar-submenu " style={{ marginLeft: "-25px" }}>
-                        {item.children.map((child) => (
-                            <NavItem key={child.name}>
-                                <NavLink
-                                    onClick={() => router.push(`/ms-admin/${child.path}`)}
-                                    className={`sidenav-subitem ${isActive(child.path) ? "active" : ""
-                                        }`}
-                                    style={{ cursor: "pointer" }}
-                                >
-                                    <div className="d-flex align-items-center">
-                                        {child.icon && (
-                                            <span className="me-2 d-flex align-items-center">
-                                                {child.icon}
-                                            </span>
-                                        )}
-                                        <span>{child.name}</span>
-                                    </div>
-                                </NavLink>
-                            </NavItem>
-                        ))}
-                    </div>
-                )}
-            </React.Fragment>
+            {/* Render children when expanded */}
+            {hasChildren && isExpanded && sidebarOpen && (
+              <div className="sidebar-submenu " style={{ marginLeft: "-25px" }}>
+                {item.children.map((child) => (
+                  <NavItem key={child.name}>
+                    <NavLink
+                      onClick={() => router.push(`/ms-admin/${child.path}`)}
+                      className={`sidenav-subitem ${
+                        isActive(child.path) ? "active" : ""
+                      }`}
+                      style={{ cursor: "pointer" }}
+                    >
+                      <div className="d-flex align-items-center">
+                        {child.icon && (
+                          <span className="me-2 d-flex align-items-center">
+                            {child.icon}
+                          </span>
+                        )}
+                        <span>{child.name}</span>
+                      </div>
+                    </NavLink>
+                  </NavItem>
+                ))}
+              </div>
+            )}
+          </React.Fragment>
         );
     }, [sidebarOpen, expandedMenus, isActive, toggleMenu, router]);
 
