@@ -1,0 +1,197 @@
+[
+    {
+        "id": 1,
+        "category": "Pure Collection",
+        "subCategory": "Earrings",
+        "images": [
+            "pure_earring1.jpg"
+        ],
+        "ratings": 4.7,
+        "title": "Floral Silver Earrings",
+        "price": "1200$",
+        "discount": "150$",
+        "details": "Handcrafted pure silver earrings with floral motifs. Lightweight and hypoallergenic."
+    },
+    {
+        "id": 2,
+        "category": "Designer Collection",
+        "subCategory": "Necklace",
+        "images": [
+            "designer_necklace1.jpg"
+        ],
+        "ratings": 4.9,
+        "title": "Diamond Statement Necklace",
+        "price": "5000$",
+        "discount": "700$",
+        "details": "18K gold necklace with 0.5ct diamonds. Adjustable chain for timeless elegance."
+    },
+    {
+        "id": 3,
+        "category": "Dual Tone Collection",
+        "subCategory": "Finger Rings",
+        "images": [
+            "dual_ring1.jpg"
+        ],
+        "ratings": 4.5,
+        "title": "Rose Gold & Silver Ring",
+        "price": "1800$",
+        "discount": "200$",
+        "details": "Braided dual-tone ring in rose gold and silver. Comfort-fit design."
+    },
+    {
+        "id": 4,
+        "category": "Gold Plated Collection",
+        "subCategory": "Clutches",
+        "images": [
+            "gold_clutch1.jpg"
+        ],
+        "ratings": 4.3,
+        "title": "Golden Embellished Clutch",
+        "price": "2500$",
+        "discount": "300$",
+        "details": "Vegan leather clutch with 24K gold-plated accents. Detachable chain strap."
+    },
+    {
+        "id": 5,
+        "category": "Western Collection",
+        "subCategory": "Challa",
+        "images": [
+            "western_challa1.jpg"
+        ],
+        "ratings": 4.6,
+        "title": "Boho Leather Challa",
+        "price": "800$",
+        "discount": "100$",
+        "details": "Handwoven leather challa with fringe detailing. Adjustable strap."
+    },
+    {
+        "id": 6,
+        "category": "Pure Collection",
+        "subCategory": "Necklace",
+        "images": [
+            "pure_necklace1.jpg"
+        ],
+        "ratings": 4.8,
+        "title": "Minimalist Silver Pendant",
+        "price": "1500$",
+        "discount": "250$",
+        "details": "Sleek sterling silver pendant on an 18-inch chain. Hypoallergenic."
+    },
+    {
+        "id": 7,
+        "category": "Designer Collection",
+        "subCategory": "Earrings",
+        "images": [
+            "designer_earring1.jpg"
+        ],
+        "ratings": 4.4,
+        "title": "Vintage Pearl Drops",
+        "price": "2200$",
+        "discount": "400$",
+        "details": "Freshwater pearl earrings with 14K gold hooks. Art Deco-inspired."
+    },
+    {
+        "id": 8,
+        "category": "Dual Tone Collection",
+        "subCategory": "Clutches",
+        "images": [
+            "dual_clutch1.jpg"
+        ],
+        "ratings": 4.2,
+        "title": "Silver & Black Clutch",
+        "price": "1900$",
+        "discount": "150$",
+        "details": "Structured vegan leather clutch with metal accents. Magnetic closure."
+    },
+    {
+        "id": 9,
+        "category": "Gold Plated Collection",
+        "subCategory": "Finger Rings",
+        "images": [
+            "gold_ring1.jpg"
+        ],
+        "ratings": 4.6,
+        "title": "Classic Gold Band",
+        "price": "900$",
+        "discount": "100$",
+        "details": "18K gold-plated ring with engraved motifs. Unisex design."
+    },
+    {
+        "id": 10,
+        "category": "Western Collection",
+        "subCategory": "Earrings",
+        "images": [
+            "western_earring1.jpg"
+        ],
+        "ratings": 4.0,
+        "title": "Turquoise Stone Earrings",
+        "price": "600$",
+        "discount": "50$",
+        "details": "Oxidized silver earrings with natural turquoise stones. Bohemian style."
+    },
+    {
+        "id": 11,
+        "category": "Pure Collection",
+        "subCategory": "Finger Rings",
+        "images": [
+            "pure_ring1.jpg"
+        ],
+        "ratings": 4.5,
+        "title": "Serpentine Silver Ring",
+        "price": "1300$",
+        "discount": "180$",
+        "details": "Adjustable sterling silver ring with coiled serpent design."
+    },
+    {
+        "id": 12,
+        "category": "Designer Collection",
+        "subCategory": "Clutches",
+        "images": [
+            "designer_clutch1.jpg"
+        ],
+        "ratings": 4.7,
+        "title": "Embroidered Velvet Clutch",
+        "price": "3200$",
+        "discount": "500$",
+        "details": "Limited-edition velvet clutch with crystal embroidery. Pearl handle."
+    },
+    {
+        "id": 13,
+        "category": "Dual Tone Collection",
+        "subCategory": "Challa",
+        "images": [
+            "dual_challa1.jpg"
+        ],
+        "ratings": 4.1,
+        "title": "Metal-Braided Challa",
+        "price": "1100$",
+        "discount": "120$",
+        "details": "Braided silver and gold-toned challa. Magnetic clasp."
+    },
+    {
+        "id": 14,
+        "category": "Gold Plated Collection",
+        "subCategory": "Necklace",
+        "images": [
+            "gold_necklace1.jpg"
+        ],
+        "ratings": 4.3,
+        "title": "Layered Gold Necklace",
+        "price": "2800$",
+        "discount": "350$",
+        "details": "Three dainty gold-plated chains with celestial pendants."
+    },
+    {
+        "id": 15,
+        "category": "Western Collection",
+        "subCategory": "Finger Rings",
+        "images": [
+            "western_ring1.jpg"
+        ],
+        "ratings": 4.4,
+        "title": "Horse Shoe Ring",
+        "price": "750$",
+        "discount": "80$",
+        "details": "Oxidized silver ring with horse shoe design. Adjustable band."
+    }
+]
