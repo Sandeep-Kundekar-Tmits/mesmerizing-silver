@@ -2,6 +2,42 @@
   --background: #ffffff;
   --foreground: #171717;
 }
+*
+
+.contain-layout {
+  contain: layout paint;
+}
+
+/* Add to cart items: */
+.cart-item {
+  contain: strict;
+  /* Limits reflow scope */
+  will-change: transform;
+  /* Hint for GPU acceleration */
+}
+
+/* Quantity control buttons */
+.qty-button {
+  width: 28px;
+  /* Adjust as needed */
+  height: 28px;
+  /* Adjust as needed */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Quantity display */
+.qty-display {
+  min-width: 36px;
+  /* Prevents width changes */
+  text-align: center;
+  margin: 0 8px;
+  /* Spacing between buttons */
+  font-size: 14px;
+  /* Adjust as needed */
+}
+
 
 @media (prefers-color-scheme: dark) {
   :root {
@@ -14,20 +50,41 @@ html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
+  height: 100vh;
+
+}
+
+/* formInput */
+
+.form-control:focus {
+  border-color: unset;
+  box-shadow: unset !important;
+  list-style: 0 !important;
+}
+
+.btn-outline-secondary {
+  line-height: 0 !important;
+}
+
+p,
+.tabPane {
+  font-family: "Figtree", sans-serif !important;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  list-style: none !important;
 }
 
 * {
   box-sizing: border-box;
   padding: 0;
   margin: 0;
+  font-family: "El Messiri", sans-serif !important;
+  line-height: 1.8 !important;
 }
 
 a {
@@ -40,3 +97,482 @@ a {
     color-scheme: dark;
   }
 }
+
+.Catagory-title-hover {
+  background: #000 !important;
+}
+
+
+
+.deletePopup {
+  height: 200px !important;
+}
+
+.popup {
+  box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px !important;
+}
+
+.sidebar-cart .progress {
+  margin-bottom: 20px;
+}
+
+.sidebar-cart .list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sidebar-cart .list-group-item img {
+  margin-right: 10px;
+}
+
+/* card zoom effect */
+
+/* If using a CSS file */
+.card-hover-zoom {
+  overflow: hidden;
+  /* This ensures the zoomed image doesn't overflow the card */
+}
+
+.card-hover-zoom img {
+  transition: transform 0.4s ease;
+  /* Smooth transition for the zoom effect */
+}
+
+.card-hover-zoom:hover img {
+  transform: scale(1.1);
+  /* Scale up by 10% on hover */
+}
+
+/* skeleton loading */
+
+/* Add this to your CSS file */
+.skeleton-line {
+  background-color: #e9ecef;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.skeleton-line::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* loader */
+
+.loader {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  background-color: rgba(245, 245, 245, 0.582);
+  top: 0%;
+  left: 0%;
+  z-index: 999;
+}
+
+/*  */
+.Checkout-button {
+  line-height: 12px !important;
+}
+
+.Checkout-button:hover {
+  color: white !important;
+}
+
+/* Skeleton.css */
+.skeleton-loader {
+  background-color: #e9ecef;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.25rem;
+}
+
+.skeleton-loader::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+  animation: skeletonShimmer 1.5s infinite;
+}
+
+@keyframes skeletonShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.skeleton-container {
+  padding: 1.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.skeleton-text {
+  height: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.skeleton-title {
+  height: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.skeleton-button {
+  height: 2.5rem;
+  border-radius: 0.25rem;
+}
+
+.skeleton-price {
+  height: 1.5rem;
+  width: 5rem;
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+
+/* Toaster Design */
+
+/* Jewelry-themed toast styles */
+.jewelry-toast-container {
+  font-family: 'Playfair Display', serif;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 16px 24px;
+  min-width: 300px;
+  border-left: 4px solid;
+}
+
+.jewelry-toast-body {
+  font-size: 15px;
+  color: #333;
+  display: flex;
+  align-items: center;
+}
+
+/* Success toast (e.g., item added to cart) */
+.success-toast {
+  background-color: #091a10 !important;
+  border-left-color: #0f1410;
+}
+
+/* Error toast (e.g., payment failed) */
+.error-toast {
+  background-color: #f8f9fa;
+  border-left-color: #dc3545;
+}
+
+/* Info toast (e.g., shipping info) */
+.info-toast {
+  background-color: #f8f9fa;
+  border-left-color: #17a2b8;
+}
+
+/* Warning toast (e.g., limited stock) */
+.warning-toast {
+  background-color: #f8f9fa;
+  border-left-color: #ffc107;
+}
+
+/* Special cart action toast */
+.cart-toast {
+  width: 400px !important;
+  background-color: black !important;
+  /* color: black !important; */
+  border-left-color: #6f42c1;
+}
+
+/* Special wishlist action toast */
+.wishlist-toast {
+  background-color: #f8f9fa;
+  border-left-color: #e83e8c;
+}
+
+.Toastify__close-button {
+  color: #555;
+}
+
+
+/* service slider */
+
+.serviceSection {
+  padding: 60px 0;
+  background-color: #f9f9f9;
+  position: relative;
+}
+
+.serviceWrapper {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.serviceColumn {
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.serviceColumn:hover {
+  transform: translateY(-5px);
+}
+
+/* Responsive styles */
+@media (max-width: 1199px) {
+  .serviceSection {
+    padding: 50px 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .serviceWrapper {
+    padding: 20px;
+  }
+
+  .serviceColumn {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .serviceSection {
+    padding: 40px 0;
+  }
+
+  .serviceWrapper {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 575px) {
+  .serviceColumn {
+    padding: 15px 10px;
+  }
+}
+
+/* master cart */
+
+.service-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  transition: all 0.3s ease;
+  width: 100%;
+  /* Ensure full width of parent */
+  max-width: 280px;
+  /* Fixed maximum width */
+  margin: 0 auto;
+  /* Center the card */
+  box-sizing: border-box;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icon-container {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-container svg {
+  width: 40px;
+  height: 40px;
+  color: #2a2a2a;
+}
+
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.service-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.service-description {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .service-card {
+    padding: 20px;
+    max-width: 240px;
+  }
+
+  .icon-container {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 15px;
+  }
+
+  .icon-container svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .service-title {
+    font-size: 16px;
+  }
+
+  .service-description {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 576px) {
+  .service-card {
+    max-width: 100%;
+    padding: 20px 15px;
+  }
+}
+
+.alert {
+  max-width: 100% !important;
+}
+
+
+/* loader */
+.loader-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  /* More visible */
+  display: flex !important;
+  /* Force display */
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.orderTable {
+
+  
+  display: block;
+  overflow: auto !important;
+  width: 100% !important;
+  height: 60vh !important;
+  table-layout: fixed;
+}
+
+/* Ensure arrow containers are big enough */
+.slick-prev,
+.slick-next {
+  z-index: 2;
+  width: 30px;  /* bigger clickable area */
+  height: 30px;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Push them outside for better spacing */
+.slick-prev {
+  left: -60px; /* move left arrow further out */
+}
+.slick-next {
+  right: -60px; /* move right arrow further out */
+}
+
+/* Make the actual arrow icon bigger */
+.slick-prev:before,
+.slick-next:before {
+  font-family: "slick"; /* keep default slick font */
+  font-size: 35px !important; /* force bigger icon */
+  line-height: 1 !important; /* reset line height to avoid clipping */
+  color: #d9534f !important; /* Bootstrap danger red */
+  opacity: 1;
+}
+
+/* Adjust for tablets so arrows don't go too far off-screen */
+@media (max-width: 1024px) {
+  .slick-prev {
+    left: -40px;
+  }
+  .slick-next {
+    right: -40px;
+  }
+}
+
+/* On small screens, usually hide arrows (optional) */
+@media (max-width: 768px) {
+  .slick-prev,
+  .slick-next {
+    display: none !important;
+  }
+}
+
+
+/* Force slick-track to align left */
+/* .slick-track {
+  display: flex !important;
+}
+
+.slick-track {
+  display: flex !important;
+}
+
+@media (min-width: 1025px) {
+  .few-products .slick-track {
+    justify-content: flex-start !important;
+  }
+
+  .many-products .slick-track {
+    justify-content: space-between !important;
+  }
+}
+
+.slick-slide {
+  flex: 0 0 auto !important;
+  display: flex !important;
+} */
